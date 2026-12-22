@@ -141,6 +141,398 @@ img {
     }
     
 
+    
+/* =================================
+   ABOUT US PAGE DESIGN
+================================= */
+
+.about-page {
+    margin: 0;
+    padding: 0;
+    background: #100e20 !important;
+    background-image: none !important;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Main layout */
+
+.about-page .about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 70px 8%;
+    min-height: 80vh;
+    background: linear-gradient(
+        135deg,
+        #100e20,
+        #211538
+    );
+}
+
+/* LEFT SECTION */
+
+.about-page .about-left {
+    width: 45%;
+}
+
+.about-page .about-left h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #ff7300;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+/* Artist picture */
+
+.about-page .about-left img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid#ff7300;
+    box-shadow: 0 10px 35px rgba(255, 79, 163, 0.2);
+}
+
+/* RIGHT SECTION */
+
+.about-page .about-right {
+    width: 50%;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 35px;
+    border-radius: 15px;
+    border-left: 4px solid #ff7300;
+}
+
+.about-page .about-right p {
+    font-size: 17px;
+    line-height: 2;
+    color: #e5e1ee;
+    text-align: left;
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 768px) {
+
+    .about-page .about-container {
+        flex-direction: column;
+        padding: 35px 6%;
+        gap: 35px;
+    }
+
+    .about-page .about-left,
+    .about-page .about-right {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .about-page .about-left h1 {
+        font-size: 32px;
+    }
+
+    .about-page .about-left img {
+        height: auto;
+    }
+
+    .about-page .about-right {
+        padding: 20px;
+    }
+
+    .about-page .about-right p {
+        font-size: 16px;
+    }
+}
+
+
+
+/* =================================
+   ARTIST PROFILE PAGE
+================================= */
+
+.profile-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #100e20 !important;
+    background-image: none !important;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* Main container */
+
+.profile-page .profile-container {
+    width: 75%;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #211538;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Main heading */
+
+.profile-page h1 {
+    text-align: center;
+    color: #ff7300;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* Introduction */
+
+.profile-page .profile-intro {
+    text-align: center;
+    color: #d8cce5;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* Artist table */
+
+.profile-page .artist-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Table headings */
+
+.profile-page .artist-table th {
+    background: #ff7300;
+    color: white;
+    padding: 18px;
+    text-align: left;
+    font-size: 17px;
+}
+
+/* Table data */
+
+.profile-page .artist-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #493457;
+    font-size: 16px;
+}
+
+/* First column */
+
+.profile-page .artist-table td:first-child {
+    color: #ff7300;
+    font-weight: bold;
+    width: 40%;
+}
+
+/* Second column */
+
+.profile-page .artist-table td:last-child {
+    color: #eee8f5;
+}
+
+/* Alternate row colours */
+
+.profile-page .artist-table tr:nth-child(even) {
+    background: #302044;
+}
+
+.profile-page .artist-table tr:nth-child(odd) {
+    background: #261a38;
+}
+
+/* Hover effect */
+
+.profile-page .artist-table tr:hover {
+    background: #493052;
+    transition: 0.3s;
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 768px) {
+
+    .profile-page .profile-container {
+        width: 85%;
+        padding: 20px;
+        margin: 30px auto;
+    }
+
+    .profile-page h1 {
+        font-size: 30px;
+    }
+
+    .profile-page .artist-table th,
+    .profile-page .artist-table td {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* =================================
+   CONTACT US PAGE
+================================= */
+
+.contact-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #100e20 !important;
+    background-image: none !important;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+
+.contact-page .contact-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+}
+
+/* Introduction section */
+
+.contact-page .contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-page .contact-heading h3 {
+    color: #ff7300;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+.contact-page .contact-heading h1 {
+    color: white;
+    font-size: 36px;
+    max-width: 850px;
+    margin: 20px auto;
+    line-height: 1.4;
+}
+
+.contact-page .contact-heading p {
+    color: #c9bfd8;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Contact information */
+
+.contact-page .contact-details {
+    background: #211538;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 4px solid #ff7300;
+    margin-bottom: 35px;
+}
+
+.contact-page .contact-details h2 {
+    color: #ff7300;
+    margin-bottom: 20px;
+}
+
+.contact-page .contact-details p {
+    color: #eee8f5;
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+/* Contact form section */
+
+.contact-page .contact-form {
+    background: #211538;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.contact-page .contact-form h2 {
+    color: #ff7300;
+    margin-bottom: 25px;
+}
+
+/* Form labels */
+
+.contact-page .contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Input fields */
+
+.contact-page .contact-form input,
+.contact-page .contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #59436c;
+    border-radius: 7px;
+    background: #100e20;
+    color: white;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* When someone clicks an input */
+
+.contact-page .contact-form input:focus,
+.contact-page .contact-form textarea:focus {
+    border-color: #ff7300;
+}
+
+/* Send button */
+
+.contact-page .contact-form button {
+    background: #ff7300;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-page .contact-form button:hover {
+    background: #ff7300;
+    transform: translateY(-2px);
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 768px) {
+
+    .contact-page .contact-container {
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .contact-page .contact-heading h1 {
+        font-size: 27px;
+    }
+
+    .contact-page .contact-heading p {
+        font-size: 15px;
+    }
+
+    .contact-page .contact-form,
+    .contact-page .contact-details {
+        padding: 20px;
+    }
+
+}
 
 
 
